@@ -6,3 +6,5 @@ The user can select his preferred movies (based on which the recommendations wil
 The documentation is spread out across 2 pages: [Page 2](https://github.com/itrajanovska/movie-recommendation-system/wiki/Page-2) and [Page 3](https://github.com/itrajanovska/movie-recommendation-system/wiki/Page-3).
 
 Also, there are links in the sidebar for each of the documentation points for convenience.
+
+![out](https://user-images.githubusercontent.com/44849389/52539970-785ffb80-2d84-11e9-9ddc-5e191690cf9c.gif)
