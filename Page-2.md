@@ -21,6 +21,8 @@ This UML sequence diagram displays the interaction of the back-end objects that 
 ### 2. Metrics (at least two. Sonarcube would be great)
 
 Sonarqube is used to calculate various metrics. Also there's a [travis-ci config](https://github.com/itrajanovska/movie-recommendation-system/blob/master/.travis.yml#L6) set up in order to continuously do the sonarqube analysis. The results can be seen in the [sonarcloud.io dashboard](https://sonarcloud.io/dashboard?id=itrajanovska-github).
+In the screenshot below it can be seen that there' no code duplications, no code smells, no bugs and 19% code test coverage.
+![sonarcloud dashboard](https://user-images.githubusercontent.com/44849389/52539808-b2300280-2d82-11e9-8ade-b69e977fd63b.png)
 
 
 ### 3. Clean Code Development (at least 5 points you can show me)
