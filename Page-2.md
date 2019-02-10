@@ -35,7 +35,7 @@ In [TheMovieDbServiceImpl](https://github.com/itrajanovska/movie-recommendation-
 **Favor Composition over Inheritance (FCoI)**
 
 Composition is used throughout the project, for example in [MovieServiceImpl](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/impl/MovieServiceImpl.kt), [TheMovieDbServiceImpl](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/impl/TheMovieDbServiceImpl.kt) and [HomeController](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/views/home/HomeController.kt).
-
+Class inheritance is not used anywhere in the project.
 
 **Single Responsibility Principle (SRP)**
 
