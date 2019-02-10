@@ -7,4 +7,5 @@ Travis-CI is used - the config is located [here](https://github.com/itrajanovska
 
 
 ### 7. DSL (Create a small DSL Demo example snippet in your code even if it does not contribute to your project)
- 
+
+The code is located [here](https://github.com/itrajanovska/movie-recommendation-system/blob/master/dsl/Dsl.kt). As an example, a DSL is created for a student object that consists of name, index, address and multiple subject grades.
