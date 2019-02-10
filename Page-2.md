@@ -1,5 +1,8 @@
 ### 1. UML (at least 3 diagrams)
 
+This UML class diagram shows the basic entities used in the application.
+![movie recommendation - UML Class Diagram](https://user-images.githubusercontent.com/44849389/52539509-223c8980-2d7f-11e9-97cb-862b9d494f2a.png)
+
 This UML activity diagram shows the basic flow by which the user selects his/her favourite movie and the way the recommendations are calculated.
 ![movie recommendation - UML Activity Diagram](https://user-images.githubusercontent.com/44849389/52534729-6874f700-2d45-11e9-98a4-8b384819d7c1.png)
 
