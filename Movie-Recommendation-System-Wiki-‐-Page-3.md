@@ -19,3 +19,5 @@ In the function [here](https://github.com/itrajanovska/movie-recommendation-syst
 
 - use clojures / anonymous functions
 
+Usage examples: [here](https://github.com/itrajanovska/movie-recommendation-system/blob/d4a5156981fa3f9cbf27b6cd9a58cad7a411f117/analytics/grpc/recommender_servicer.py#L26), [here](https://github.com/itrajanovska/movie-recommendation-system/blob/d4a5156981fa3f9cbf27b6cd9a58cad7a411f117/app/src/main/java/edu/beuth/movies/models/FavouriteMoviesResponse.kt#L7).
+
