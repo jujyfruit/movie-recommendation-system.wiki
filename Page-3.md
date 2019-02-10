@@ -1,7 +1,7 @@
 
 ### 5. Continous Delivery (show me your pipeline in e.g. Jenkins and Travis-CI)
 Travis-CI is used - the config is located [here](https://github.com/itrajanovska/movie-recommendation-system/blob/master/.travis.yml), the Travis-CI page is [here](https://travis-ci.org/itrajanovska/movie-recommendation-system).
-
+![travis dashboard](https://user-images.githubusercontent.com/44849389/52539915-e657f300-2d83-11e9-99db-821008a70e70.png)
 
 ### 7. DSL (Create a small DSL Demo example snippet in your code even if it does not contribute to your project)
 
