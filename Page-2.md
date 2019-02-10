@@ -63,3 +63,8 @@ The project leverages [Spring Framework's inversion of control container](https:
 ### 4. Build Management with any Build System as Ant, Maven, Gradle, etc.
 
 Gradle is used as a build management tool, the config is located [here](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/build.gradle).
+
+
+<br/>
+
+The next documentation points are located in [Page 3](https://github.com/itrajanovska/movie-recommendation-system/wiki/Page-3).
