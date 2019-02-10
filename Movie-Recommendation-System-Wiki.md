@@ -20,3 +20,6 @@ This UML sequence diagram displays the interaction of the back-end objects that 
 ### 2. Metrics (at least two. Sonarcube would be great)
 
 Sonarqube is used to calculate various metrics. Also there's a [travis-ci config](https://github.com/itrajanovska/movie-recommendation-system/blob/9df067df9262f667e1337010847a4a204e04ebd6/.travis.yml#L6) set up in order to continuously do the sonarqube analysis. The results can be seen in the [sonarcloud.io dashboard](https://sonarcloud.io/dashboard?id=itrajanovska-github).
+
+
+### 3. Clean Code Development (at least 5 points you can show me)
