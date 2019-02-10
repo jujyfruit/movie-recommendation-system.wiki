@@ -48,3 +48,8 @@ The project leverages [Spring Framework's inversion of control container](https:
 **Automated unit tests**
  
 [SpockFramework](http://spockframework.org/) is used to write unit tests for the various services. Example test classes: [HomeControllerTest](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/test/groovy/edu/beuth/movies/HomeControllerTest.groovy), [MovieServiceImplTest](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/test/groovy/edu/beuth/movies/MovieServiceImplTest.groovy), [TheMovieDbServiceImplTest](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/test/groovy/edu/beuth/movies/TheMovieDbServiceImplTest.groovy). The test are run automatically during each build on Travis-CI ([here](https://github.com/itrajanovska/movie-recommendation-system/blob/master/.travis.yml#L14) is the command with which the tests are called during the Travis build). Also, the [Jacoco](https://github.com/jacoco/jacoco) plugin is used to generate a test code coverage report automatically.
+
+
+### 4. Build Management with any Build System as Ant, Maven, Gradle, etc.
+
+Gradle is used as a build management tool, the config is located [here](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/build.gradle).
