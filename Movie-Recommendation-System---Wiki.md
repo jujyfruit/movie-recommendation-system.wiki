@@ -1,0 +1,17 @@
+## Movie Recommendation System 
+
+The Movie Recommendation System enables a user to get movie recommendations based on his movie preferences. 
+The user can select his preferred movies (based on which the recommendations will be calculated) by manually searching and selecting movies that exist in the system, or by importing his/her favourite movies from [TheMovieDb](https://www.themoviedb.org/).
+
+The following is a point by point checklist related to the project requirements.
+
+### 1. UML (at least 3 diagrams)
+
+This UML activity diagram shows the basic flow by which the user selects his/her favourite movie and the way the recommendations are calculated.
+![movie recommendation - UML Activity Diagram](https://user-images.githubusercontent.com/44849389/52534729-6874f700-2d45-11e9-98a4-8b384819d7c1.png)
+
+This UML sequence diagram displays the interaction of the back-end objects that is needed for the movie calculations to be calculated.
+![movie recommendation - UML sequence diagram](https://user-images.githubusercontent.com/44849389/52534731-6a3eba80-2d45-11e9-8fa3-bb1ef6d5e5f7.png)
+
+This UML sequence diagram displays the interaction of the back-end objects that is needed in order to load the user's favourite movies in [TheMovieDb](https://www.themoviedb.org/). 
+![select reference movies - UML sequence diagram](https://user-images.githubusercontent.com/44849389/52534732-6ca11480-2d45-11e9-8678-ebdc248a9f7f.png)
