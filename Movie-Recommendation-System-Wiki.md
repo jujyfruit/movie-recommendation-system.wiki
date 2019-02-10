@@ -15,3 +15,8 @@ This UML sequence diagram displays the interaction of the back-end objects that 
 
 This UML sequence diagram displays the interaction of the back-end objects that is needed in order to load the user's favourite movies in [TheMovieDb](https://www.themoviedb.org/). 
 ![select reference movies - UML sequence diagram](https://user-images.githubusercontent.com/44849389/52534732-6ca11480-2d45-11e9-8678-ebdc248a9f7f.png)
+
+
+### 2. Metrics (at least two. Sonarcube would be great)
+
+Sonarqube is used to calculate various metrics. Also there's a [travis-ci config](https://github.com/itrajanovska/movie-recommendation-system/blob/9df067df9262f667e1337010847a4a204e04ebd6/.travis.yml#L6) set up in order to continuously do the sonarqube analysis. The results can be seen in the [sonarcloud.io dashboard](https://sonarcloud.io/dashboard?id=itrajanovska-github).
