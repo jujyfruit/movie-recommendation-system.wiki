@@ -23,14 +23,25 @@ Sonarqube is used to calculate various metrics. Also there's a [travis-ci config
 
 
 ### 3. Clean Code Development (at least 5 points you can show me)
-principle - Don't Repeat Yourself (DRY)
+
+**principle - Don't Repeat Yourself (DRY)**
+
 ![Code duplication metric](https://user-images.githubusercontent.com/44849389/52536144-ee4d6e00-2d56-11e9-8bce-fbaf96cc5931.png)
 In [TheMovieDbServiceImpl](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/impl/TheMovieDbServiceImpl.kt) class there's a `getApiPath` function that calculates the full api path for an endpoint. This method is reused 4 times throughout the class.
 
-Favorite Composition over Inheritance (FCoI)
+**Favor Composition over Inheritance (FCoI)**
+
 Composition is used throughout the project, for example in [MovieServiceImpl](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/impl/MovieServiceImpl.kt), [TheMovieDbServiceImpl](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/impl/TheMovieDbServiceImpl.kt) and [HomeController](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/views/home/HomeController.kt).
 
-Single Responsibility Principle (SRP)
+
+**Single Responsibility Principle (SRP)**
+
 [TheMovieDbServiceImpl](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/impl/TheMovieDbServiceImpl.kt) is used only for communicating with the TheMovieDB API.
 [HomeController](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/views/home/HomeController.kt) is used only for routing the front-end requests to the back-end services.
 [MovieServiceImpl](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/impl/MovieServiceImpl.kt) is used only for loading movies data from the database.
+
+
+**Interface Segregation Principle (ISP)**
+
+All back-end services are modelled by interfaces. The client code that uses them only uses the interface and is not aware of the concrete implementations. Example interfaces: [MovieService](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/MovieService.kt), [TheMovieDbService](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/TheMovieDbService.kt), [MovieRecommender](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/recommender/MovieRecommender.kt).
+Example usage of the interfaces: [HomeController](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/views/home/HomeController.kt#L17).
