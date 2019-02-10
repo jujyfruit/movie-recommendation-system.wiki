@@ -7,4 +7,7 @@ The documentation is spread out across 2 pages: [Page 2](https://github.com/itra
 
 Also, there are links in the sidebar for each of the documentation points for convenience.
 
+The live application can be seen on http://35.246.151.112/
+
+Below is a gif showing how the application can be used.
 ![out](https://user-images.githubusercontent.com/44849389/52539970-785ffb80-2d84-11e9-9ddc-5e191690cf9c.gif)
