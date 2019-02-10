@@ -45,3 +45,13 @@ Composition is used throughout the project, for example in [MovieServiceImpl](ht
 
 All back-end services are modelled by interfaces. The client code that uses them only uses the interface and is not aware of the concrete implementations. Example interfaces: [MovieService](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/MovieService.kt), [TheMovieDbService](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/TheMovieDbService.kt), [MovieRecommender](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/services/recommender/MovieRecommender.kt).
 Example usage of the interfaces: [HomeController](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/views/home/HomeController.kt#L17).
+
+
+**Dependency Inversion Principle**
+
+The project leverages [Spring Framework's inversion of control container](https://docs.spring.io/spring/docs/3.2.x/spring-framework-reference/html/beans.html) in order to implement the DI principle. Example usage dependency inversion: [HomeController](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/main/java/edu/beuth/movies/views/home/HomeController.kt#L17).
+
+
+**Automated unit tests**
+ 
+[SpockFramework](http://spockframework.org/) is used to write unit tests for the various services. Example test classes: [HomeControllerTest](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/test/groovy/edu/beuth/movies/HomeControllerTest.groovy), [MovieServiceImplTest](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/test/groovy/edu/beuth/movies/MovieServiceImplTest.groovy), [TheMovieDbServiceImplTest](https://github.com/itrajanovska/movie-recommendation-system/blob/master/app/src/test/groovy/edu/beuth/movies/TheMovieDbServiceImplTest.groovy). The test are run automatically during each build on Travis-CI ([here](https://github.com/itrajanovska/movie-recommendation-system/blob/master/.travis.yml#L14) is the command with which the tests are called during the Travis build). Also, the [Jacoco](https://github.com/jacoco/jacoco) plugin is used to generate a test code coverage report automatically.
