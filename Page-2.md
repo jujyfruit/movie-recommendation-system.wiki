@@ -1,5 +1,10 @@
 ### 1. UML (at least 3 diagrams)
 
+The following diagram shows the separate building blocks of the application and how they interact with each other.
+The Web Application is written in Kotlin and Java. The analytics engine is written in Python.
+The 2 services interact with each other via [gRPC](https://grpc.io/) calls.
+![services diagram](https://user-images.githubusercontent.com/44849389/52539616-ad6a4f00-2d80-11e9-9ded-ed6ecdc0b35f.png)
+
 This UML class diagram shows the basic entities used in the application.
 ![movie recommendation - UML Class Diagram](https://user-images.githubusercontent.com/44849389/52539509-223c8980-2d7f-11e9-97cb-862b9d494f2a.png)
 
